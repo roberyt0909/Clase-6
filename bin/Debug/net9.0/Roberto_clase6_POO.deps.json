@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Roberto_clase6_POO/1.0.0": {
+        "runtime": {
+          "Roberto_clase6_POO.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Roberto_clase6_POO/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
